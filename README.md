@@ -1,7 +1,7 @@
 ### Hi, I'm Leo 👋
   
   Frontend / full-stack engineer. Care about TypeScript, React, and the parts of the browser most people skip the docs for —
-  layout, paint, GC, the cost of a reflow.
+  layout, paint, the cost of a reflow.
 
   **Currently** sharpening fundamentals around rendering performance and DX tooling.
   
